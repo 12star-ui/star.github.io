@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Home</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: "Segoe UI", system-ui, sans-serif;
+            background: #0b0b12;
+            color: #e5e7eb;
+            min-height: 100vh;
+            background-image: 
+                radial-gradient(circle at 20% 10%, rgba(99, 102, 241, 0.15) 0%, transparent 40%),
+                radial-gradient(circle at 80% 90%, rgba(167, 139, 250, 0.15) 0%, transparent 40%);
+        }
+
+        .container {
+            max-width: 680px;
+            margin: 0 auto;
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        /* 头像 */
+        .avatar {
+            width: 130px;
+            height: 130px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid rgba(255,255,255,0.1);
+            box-shadow: 0 0 30px rgba(139, 92, 246, 0.3);
+            transition: transform 0.3s ease;
+        }
+
+        .avatar:hover {
+            transform: scale(1.05);
+        }
+
+        h1 {
+            font-size: 28px;
+            margin: 24px 0 8px;
+            background: linear-gradient(90deg, #a78bfa, #6366f1);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+
+        .bio {
+            color: #9ca3af;
+            font-size: 16px;
+            margin-bottom: 40px;
+            line-height: 1.6;
+        }
+
+        /* 链接卡片 */
+        .link-card {
+            display: block;
+            text-decoration: none;
+            color: #e5e7eb;
+            background: rgba(255,255,255,0.05);
+            border: 1px solid rgba(255,255,255,0.1);
+            border-radius: 12px;
+            padding: 16px 20px;
+            margin: 12px 0;
+            transition: all 0.3s ease;
+        }
+
+        .link-card:hover {
+            background: rgba(139, 92, 246, 0.15);
+            border-color: rgba(139, 92, 246, 0.3);
+            transform: translateY(-3px);
+        }
+
+        .footer {
+            margin-top: 60px;
+            font-size: 13px;
+            color: #6b7280;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- 替换成你自己头像图片地址 -->
+        <img class="avatar" src="avatar.jpg" alt="avatar">
+        
+        <!-- 改你的名字 -->
+        <h1>Your Name</h1>
+        
+        <!-- 个人简介 -->
+        <p class="bio">UI Designer / 热爱设计 · 生活 · 创作<br>保持热爱，奔赴山海</p>
+
+        <!-- 链接卡片 自己改文字和href地址 -->
+        <a href="https://space.bilibili.com/" class="link-card">
+            Bilibili 主页
+        </a>
+        <a href="https://github.com/" class="link-card">
+            GitHub 仓库
+        </a>
+        <a href="#" class="link-card">
+            作品集展示
+        </a>
+        <a href="#" class="link-card">
+            联系方式
+        </a>
+
+        <div class="footer">
+            © 2025 Personal Online · All Rights Reserved
+        </div>
+    </div>
+</body>
+</html>
